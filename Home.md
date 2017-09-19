@@ -1,4 +1,4 @@
-Check our About, Research and Technology at the https://nonsense.ws laboratory.
+Check our [About](https://nonsense.ws/about), [Research](https://nonsense.ws/research) and [Technology](https://nonsense.ws/technology) at [nonsense](https://nonsense.ws).
 
 `
     ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░╔░Ñß╠░░░░░░░░░░░░░░░░░░░░░░░»░░░░░░░░░░░░░░░░░░░░░

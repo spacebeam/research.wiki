@@ -1,4 +1,4 @@
-Check our [About](https://nonsense.ws/about), [Research](https://nonsense.ws/research) and [Technology](https://nonsense.ws/technology) at [nonsense](https://nonsense.ws).
+Check [About](https://nonsense.ws/about) our [Research](https://nonsense.ws/research) and [Technology](https://nonsense.ws/technology) at [nonsense](https://nonsense.ws).
 
 `
     ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░╔░Ñß╠░░░░░░░░░░░░░░░░░░░░░░░»░░░░░░░░░░░░░░░░░░░░░

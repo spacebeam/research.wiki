@@ -1,1 +1,1 @@
-gh
+here we are start testing the automatization of static landing pages and docs with project repo.wiki 

@@ -1,7 +1,3 @@
-Title: Abstraction Models
-Date: 2017-04-03 16:22
-Category: Chaos
-
 In trying to understand what is happenng around us we are faced with a fundamental problem.
 
 There are just to many facts, details and items requiring consideration.

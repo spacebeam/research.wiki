@@ -1,7 +1,3 @@
-Title: Utility of Conflict
-Date: 2017-06-02 16:20
-Category: About
-
 Organizations that posses the capacity to deal adequately with conflict have been described as follows:
 
 1. They posses the machinery to deal constructively with conflict. They have an structure which facilitates constructive interaction between individuals and work groups.

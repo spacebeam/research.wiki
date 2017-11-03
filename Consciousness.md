@@ -1,6 +1,4 @@
-Title: Actions and Consciousness
-Date: 2017-04-03 16:21
-Category: Chaos
+> Actions and Consciousness
 
 Our emphasis is on people in organizations where managers have to make decisions even through their knowledge and concepts may be wrong or inadequate.
 

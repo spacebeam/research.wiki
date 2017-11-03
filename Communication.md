@@ -1,8 +1,4 @@
-Title: Communication Systems
-Date: 2017-10-08 04:20
-Category: About
-
-Communication involves transactions between people.
+> Communication involves transactions between people.
 
 Its inter-personal nature makes it singularly important for the study of organizations.
 

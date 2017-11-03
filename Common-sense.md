@@ -1,8 +1,4 @@
-Title: Common Sense
-Date: 2017-10-13 04:20
-Category: About
-
-Common sense in the context of information theory.
+> What could be described as common sense in the context of information theory?
 
 The concept of error-free transmission suggests that since there is always some type of noise in a communications system there is always some error in the communication which we can at least hope to reduce to a minimum level.
 

@@ -1,6 +1,4 @@
-Title: What is computation?
-Date: 2014-08-06 16:20
-Category: About
+> What is computation?
 
 Computation reducible to:
 

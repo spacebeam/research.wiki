@@ -2,7 +2,7 @@ Title: Cubos
 Date: 2017-11-02 04:20
 Category: About
 
-> In the name of nonsense, it is finally refused the conception of duality and the Aristotelian formal logic.
+> In the name of nonsense, we refuse the conception of duality and the Aristotelian formal logic.
 
 Our primary user base is within the high-performance computing community. However, our power users come from a wide variety of industries.
 

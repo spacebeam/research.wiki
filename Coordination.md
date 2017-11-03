@@ -1,7 +1,3 @@
-Title: Achieving Coordination
-Date: 2016-09-28 16:20
-Category: Community
-
 Having covered the essential core of distribution let us now consider how several loops are connected to provide that synchronization of effort we think of as coordination.
 
 #### Programmed links

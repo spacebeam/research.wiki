@@ -1,7 +1,3 @@
-Title: Communication Complex
-Date: 2017-07-14 04:19
-Category: About
-
 One sector, semantics, concerns it-self with the meaning of symbols and words.
 
 Another sector, syntax, is concerned with the systematic properties of communication, that is, the relations between the symbols used.

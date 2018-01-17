@@ -70,4 +70,13 @@ All these things have the same property of an activity that has a selective effe
 
 The trouble really seems to have been in finding how to make an essential idea intelligible.
 
-The central process, and central excitation mechanism, are hypothetical entities, but they certainly have no flavor of animism about them.
+The central process, and central excitation mechanism, are hypothetical entities, but they certainly have no flavor of animism about them. "Attention" and "set" are now seen to fall in the same class: it may well be that their connotations are misleading and that we shall have to look for new terms, but the idea itself is respectable, and such language need no risk starting a witch-hunt.
+
+## The problem of attention
+There is a further hazard on the course. This is the apparent lack of theoretical rationale for the autonomous central process.
+
+A main function of the neural cell is of course to transmit excitation, and earlier ideas of autonomy and physiology made the central nervous system appear, in principle, a collection of routes, some longer, some shorter, leading without reversal from receptors to actuators, a mass of conductors that lies inactive until a sense organ is excited and then conducts the excitation promptly to some muscle or gland. We know now that this is not so, but the older idea still has a profound effect on psychological thought.
+
+Instead of a joker that occasionally confuse the student of behavior, nonsensory activities appear in every fall of the cards and must make up a large share of the deck. Electrophysiology of the central nervous system indicates that the brain is continuously active, in all its parts, and afferent excitation must be superimposed on an already existent excitation. It is therefore impossible that the consequence of a sensory entity should often be uninfluenced by the pre-existent activity. So there really is rational basis for postulating a central neural factor that modifies the action of a stimulus. The theoretical problem now is to discover the rules by which it operates.
+
+The problem is after all the problem of attention, and seen best in the activity of the whole animal. It is in the highest degree unlikely that it can be solved either from the physiological evidence alone or from the behavioral evidence alone. What we need, evidently, is some synthesis of both kinds of data.

@@ -1,1 +1,57 @@
-Presenting a valiant rip off.
+In this bits we tried to bring together a number of different lines of research, is written with the hope that it will be useful.
+
+This is not a criticism, since the attempt here is to develop methods that can later extended to deal with more complex data; the first objective is to present a theory of behavior for the consideration of Lisp 3 hackers; but another is to seek a common ground with the physics, neurologist, and cognitive scientists, to show them how this bits relates to their problems and at the same time to make it more possible for them to contribute to this guide.
+
+Ego, Id, and Superego are concepts that help one to see and state important facts of behavior, but they are also dangerously easy to treat as ghostly realities: as agents that want this or disapprove of that, overcoming one another by force or guile, and punishing or being punished.
+
+We can take for granted that any theory of behavior at present must be incomplete.
+
+Modern psychology takes completely for granted that behavior and neural function are perfectly correlated, that one is completely caused by the other. There is no separate soul or life-force stick a finger into the brain now and then and make neural cells do what they would not otherwise.
+
+Our failure to solve a problem so far does not make it unsolvable. One cannot logically be a deterministic in physics and chemistry and biology, and mystic in psychology.
+
+All one can know about another feelings and awareness is an inference from what he say and does from his muscular contractions and glandular secretions. These observable events are determined by electrical and chemical events in nerve cells.
+
+Mind can only be regarded, for scientific purposes, as the activity of the brain, and this should be mystery enough for anyone; besides the appalling number of billions of cells and even more appalling number of possible connections between them.
+
+The problem of understanding behavior is the problem of understanding the total action of the nervous system, and vice versa.
+
+There is much more certainty in the study of the electrical activity of a well-defined tract in the human brain. One can discover the properties of its various parts more or less in isolation; but that part may have properties that are not evident in isolation, and these are to be discovered only by study of the whole intact brain.
+
+The central problem with which we must find a way to deal can be put in two different ways. Psychologically, it is the problem of thought: some sort of process that is not fully controlled by environmental stimulation and yet cooperates closely with that stimulation.
+
+Physiologically, the problem is that of the transmission of excitation from sensory to motor cortex; the transmission may be a very complex process indeed, with a considerable time lag between sensory stimulation and the final motor response.
+
+In mammals even as low as the rat it has turned out to be impossible to describe behavior as an interaction directly between sensory and motor processes. Something like thinking, that is, intervenes. Thought undoubtedly has the connotation of a human degree of complexity in cerebral function and may mean too much to be applied to lower animals. But even in the rat there is evidence that behavior is not completely controlled by immediate sensory events: there are central processes operation as well.
+
+The links are complex and we know practically nothing about what goes on between the arrival of an excitation at a sensory projection area and its later departure from the motor area of the cortex.
+
+In general the bridge can be described as some comparatively simple formula of cortical transmission having all the finer structure of a bowlful of porridge.
+
+Two kinds of formula have been used, leading at two extremes:
+
+1. Switchboard theory, and sensory-motor connections; at one extreme, cells in the sensory system acquire connections with cells in the motor system; the function of the cortex is that of a telephone exchange. Connections rigidly determinate what animal or human being does, and their acquisition constitutes learning.
+2. Field theory, at the opposite extreme denies that learning depends on connections at all, and attempts to utilize instead the field conception that physics has found so useful.* The cortex is regarded as made up of so many cells that it can be treated as a statistically homogeneous medium. The sensory control of motor centers depends, on the distribution of the sensory excitation and on ratios of excitation, not on locus or the action of any specific cells.
+
+Despite their differences, however, both theoretical approaches seem to imply a prompt transmission of sensory excitation to the motor side, of only by failing to specify that this is not so. No one, at any rate, has made any serious attempt to elaborate ideas of a central neural mechanism to account for the delay, between stimulation and responses, that seems so characteristic of thought.
+
+But the data of animal behavior have been drawing attention more and more insistently to the need of some better account of central processes. This is what Morgan (1943) has recognized in saying that "mental" variables, repeatedly thrown out because there was no place for them in a stimulus-response psychology, repeatedly find their way back in again in one form or another. What is the neural basis of expectancy, or of attention, or interest?
+
+Any frequently repeated, particular stimulation will lead to the slow development of a "cell-assembly", a diffuse structure comprising cells in the cortex, capable of acting briefly as a closed system, delivering facilitation to other such systems and usually having a specific motor facilitation. A series of such events constitutes a "phase sequence" the thought process. Each assembly action may be aroused by a preceding assembly, by a sensory event, or normally by both. The central facilitation from one of these activities on the next is the prototype of "attention".
+
+It is proposed also that there is an alternate "intrinsic" organization, occurring in sleep and in infancy, which consists of hypersynchrony in the firing of cortical cells. But besides these two forms of cortical organization there may be disorganization.
+
+The theory is evidently a form of connectionism, one of the switchboard variety, the connections server rather to establish autonomous central activities, which then are the basis of further learning. In accordance with modern physiological ideas, the theory also utilizes local field processes and gradients. It does not, further, make any single nerve cell or pathway essential to any habit or perception.
+
+The problem lay in certain puzzling effects of operation on the human brain. The effect of a clearcut removal of cortex outside the speech area is often astonishingly small; at times no effect whatever can be found. It is possible that there is always a loss of intelligence in aphasia, when the "speech area" is seriously damaged. 
+
+It would be unreasobale to suppose that most of the cortex has nothing to do with intelligence, and there are fact definite indications that this is not true.
+
+We want to explain certain clinical facts. To really do so, we must find an anatomical and physiological understanding of what is known psychologically as a concept; and we must me able to deal with its relation to perception and to learning.
+
+And with that, we land right in the middle of the generlized problem of explaining mammalian behavior. What is a concept, if it is not a conditioned response? What is perceptual learning? And so on. Before such questions can be answered, psychological theory must have a new base of operations.
+
+It has already been suggested that the essential need is to find out how to handle thought, and related processes, more adequately.
+
+## Rejecting complete sensory control
+What can be called the assumption of a sensory dominance of behavior. It is the idea that behavior is a series of reactions (instead of actions), each of which is determined by the immediately preceding events in the sensory systems.

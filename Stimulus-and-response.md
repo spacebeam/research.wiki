@@ -54,4 +54,6 @@ And with that, we land right in the middle of the generlized problem of explaini
 It has already been suggested that the essential need is to find out how to handle thought, and related processes, more adequately.
 
 ## Rejecting complete sensory control
-What can be called the assumption of a sensory dominance of behavior. It is the idea that behavior is a series of reactions (instead of actions), each of which is determined by the immediately preceding events in the sensory systems.
+What can be called the assumption of a sensory dominance of behavior. It is the idea that behavior is a series of reactions (instead of actions), each of which is determined by the immediately preceding events in the sensory systems. The idea is not consistent with recognizing the existence of set, attitude, or attention.
+
+In the simplest terms, "attention" refers to a selectivity of response. Man or animal is continuously responding to some events in the environment, and not to others that could be responded to or noticed just as well. When an experimental result makes it necessary to refer to "set" or "attention", the reference means, precisely, that the activity that controls the form, speed, strength, or duration of response is not the immediately preceding excitation of receptor cells alone.

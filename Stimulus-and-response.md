@@ -57,3 +57,17 @@ It has already been suggested that the essential need is to find out how to hand
 What can be called the assumption of a sensory dominance of behavior. It is the idea that behavior is a series of reactions (instead of actions), each of which is determined by the immediately preceding events in the sensory systems. The idea is not consistent with recognizing the existence of set, attitude, or attention.
 
 In the simplest terms, "attention" refers to a selectivity of response. Man or animal is continuously responding to some events in the environment, and not to others that could be responded to or noticed just as well. When an experimental result makes it necessary to refer to "set" or "attention", the reference means, precisely, that the activity that controls the form, speed, strength, or duration of response is not the immediately preceding excitation of receptor cells alone.
+
+The fact that a response is not so controlled may be hard to explain, theoretically; but it is not mystical, and "attention" is not necessarily anthropomorphic, or animistic or undefinable.
+
+Almost without exception psychologists have recognized the existence of the selective central factor that reinforces now one response, now another. The problem is to carry out its logical conclusion an incomplete line o thought that starts out preoccupied with stimulus or stimulus configuration as the source and control of action, eventually runs into the facts of attention and so on, and then simply agrees that attention is an important fact, without recognizing that this is inconsistent with one's earlier assumptions.
+
+Psychologists have generally recognized the existence of attention or the like; another that they have done so reluctantly and sparingly, and have never recognized the fact in setting up theories, we need to find some way of dealing with the facts consistently; that element is the recognition that responses are determined by something else besides the immediately preceding sensory stimulation. It does deny that sensory stimulation is everything in behavior.
+
+All such terms, then, are a reference to the "central process" which seems relatively independent of afferent stimuli, which we shall call the autonomous central process.
+
+All these things have the same property of an activity that has a selective effect on behavior without being part of the present afferent excitation.
+
+The trouble really seems to have been in finding how to make an essential idea intelligible.
+
+The central process, and central excitation mechanism, are hypothetical entities, but they certainly have no flavor of animism about them.

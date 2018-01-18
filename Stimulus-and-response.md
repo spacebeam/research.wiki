@@ -1,6 +1,4 @@
-In this bits we tried to bring together a number of different lines of research, is written with the hope that it will be useful.
-
-This is not a criticism, since the attempt here is to develop methods that can later extended to deal with more complex data; the first objective is to present a theory of behavior for the consideration of Lisp 3 hackers; but another is to seek a common ground with the physics, neurologist, and cognitive scientists, to show them how this bits relates to their problems and at the same time to make it more possible for them to contribute to this guide.
+The first objective is to present a theory of behavior for the consideration of Lisp 3 hackers; but another is to seek a common ground with the physics, neurologist, and cognitive scientists, to show them how this bits relates to their problems and at the same time to make it more possible for them to contribute to this guide.
 
 Ego, Id, and Superego are concepts that help one to see and state important facts of behavior, but they are also dangerously easy to treat as ghostly realities: as agents that want this or disapprove of that, overcoming one another by force or guile, and punishing or being punished.
 

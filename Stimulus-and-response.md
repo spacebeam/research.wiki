@@ -1,3 +1,4 @@
+# Stimulus and response
 The first objective is to present a theory of behavior for the consideration of Lisp 3 hackers; but another is to seek a common ground with the physics, neurologist, and cognitive scientists, to show them how this bits relates to their problems and at the same time to make it more possible for them to contribute to this guide.
 
 Ego, Id, and Superego are concepts that help one to see and state important facts of behavior, but they are also dangerously easy to treat as ghostly realities: as agents that want this or disapprove of that, overcoming one another by force or guile, and punishing or being punished.
@@ -78,3 +79,22 @@ A main function of the neural cell is of course to transmit excitation, and earl
 Instead of a joker that occasionally confuse the student of behavior, nonsensory activities appear in every fall of the cards and must make up a large share of the deck. Electrophysiology of the central nervous system indicates that the brain is continuously active, in all its parts, and afferent excitation must be superimposed on an already existent excitation. It is therefore impossible that the consequence of a sensory entity should often be uninfluenced by the pre-existent activity. So there really is rational basis for postulating a central neural factor that modifies the action of a stimulus. The theoretical problem now is to discover the rules by which it operates.
 
 The problem is after all the problem of attention, and seen best in the activity of the whole animal. It is in the highest degree unlikely that it can be solved either from the physiological evidence alone or from the behavioral evidence alone. What we need, evidently, is some synthesis of both kinds of data.
+
+For our purposes, the physiological evidence can be treated under two heads, bearing on: 
+
+1. I; the existence and properties of continuous cerebral activity, 
+2. II; the nature of synaptic transmission in the central nervous system.
+
+### I
+Confirmation by Adrian, have shown with practical certainty that central nervous system is continuously active, in all parts, whether exposed to afferent stimulation or not. 
+
+There are changes of cell potential without active transmission of impulses, there is a considerable body of evidence to show that neural tissue is persistently active; Elsewhere Adrian (1934, p. 1126) has stated his general conclusions: "There are cell mechanisms in the brain which are set so that a periodic discharge is bound to take place. The moment at which it occurs can be greatly altered by afferent influences, but it cannot be postponed indefinitely."; spontaneity of firing by central neural cells is not philosophic indeterminacy, the "spontaneity" means only that synaptic stimulation is not the sole cause of firing. 
+
+Adrian also pointed out, that a cell that is capable of firing spontaneously is also open to synaptic control. A very interesting relationship exist between sensory activity, and coordinated, adaptive behavior or conscious state, sensory processes, instead if supporting synchronous rhythmic firing and large potentials, have the opposite effect. They introduce irregularity and flattening of the electrical record. Large potentials or "hypersynchrony", negate or may negate normal function.
+
+It does seem clear from the facts discussed, from the large potentials observed in sleep, and from the hypnotic effect of minimizing the normal variation of sensory activity, that the sensory input to the brain has a constantly necessary function for adaptive behavior.
+
+### II
+The nature of synaptic transmission in the central nervous system is also of fundamental importance for the theory of behavior. Transmission is not simply linear but apparently always involves some closed or recurrent circuits; and a single impulse cannot ordinarily cross a synapse-two or more must act simultaneously, and two or more afferent fibers must therefore be active in order to excite a third to which they lead.
+
+In a single system, 

@@ -1,1 +1,1 @@
-(=
+Inhibitory neurons in the central nervous system play a homeostatic role in the balance of neuronal activity between excitation and inhibition. Inhibitory neurons using acid, make compensating changes in the neuronal networks preventing runaway levels of excitation.

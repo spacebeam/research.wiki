@@ -1,3 +1,4 @@
+# Undecidable decisions
 One of the factors that make the life of self-regulating systems difficult at times is that they have blind spots where elements working with them are incapable of adequately understanding what is going on.
 
 No natural language is entirely complete or self-sufficient.

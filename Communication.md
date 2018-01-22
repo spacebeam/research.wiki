@@ -1,4 +1,5 @@
-> Communication involves transactions between people.
+## Communication
+Communication involves transactions between people.
 
 Its inter-personal nature makes it singularly important for the study of organizations.
 

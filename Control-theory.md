@@ -33,7 +33,7 @@ There are also systems within systems and loops within the loops. Since control 
 
 Looking at control as a particular type of system make us appreciate how extraordinarily complex a topic it is, and at the same time gives us an extremely valuable approach to this subject.
 
-## Control Systems
+## Control systems
 
 Control is a word that has a number of meanings.
 

@@ -1,3 +1,4 @@
+# Encoding and Decoding
 Introduction of the idea of code and the process of coding a message makes it apparent that the sender really includes several components.
 
 Since all communication is carried on in some form of language, all communications must have some process of encoding, that is, of translating information into the specific form in which it is going to be transmitted.
@@ -6,7 +7,7 @@ Taking an idea and converting it into words in normal conversation is an encodin
 
 Needless to say if the information is in code form, there must also be a decoding process in the receiver that extracts the information the code contains.
 
-#### Selection
+## Selection
 
 In addition to encoding, any sender carries out a process of selection.
 
@@ -20,13 +21,13 @@ Another type of selectivity occurs when information wanted by some members of an
 
 Selectivity also occurs at the receiving end.
 
-#### Purposes
+## Purposes
 
 Much of communication is intimately tied in with the purposes or needs of the parties involved.
 
 We communicate in order to influence the behavior of others.
 
-#### Networks
+## Networks
 
 The elements labeled "channels" need some elaboration.
 

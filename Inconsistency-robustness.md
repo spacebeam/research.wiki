@@ -1,3 +1,4 @@
+# Inconsistency robustness
 Multiple factors make life of self-regulating systems difficult at times one is that they have blind spots where elements working with them are incapable of adequately understanding what is going on.
 
 No natural language is entirely complete or self-sufficient.

@@ -120,27 +120,3 @@ WIKIDOC TOCXSL -->
 WIKIDOC PDFONLY -->
 *Don't for fuck's sake, be afraid of talking nonsense! But you must pay attention to your nonsense.*
 - Ludwig Wittgenstein
-
-The Computer Nonsense Guide describe both the languages and the operating system of Nonsense Worlds, Inc. Artificial Intelligence Laboratory completely documented by this guide.
-
-The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interface at all.
-
-The Computer Nonsense Guide is product of the efforts of many people too numerous to list here and of the unique environment of the Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
-
-[Nonsense](https://nonsense.ws) runs an open-source multidisciplinary research laboratory that conducts open work on distributed systems, tropical monkeys, artificial intelligence and high-performance computing.
-
-Our primary base is within the High Performance Computing community. However, after the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
-
-**Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple tiling window environment for play, work and science.
-
-**Our Goal**: Provide a distributed AI toolkit and workspace environment for machines of all ages.
-
-We build on top of [Debian](https://www.debian.org/) plus all Computer [Nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) interface and heavy focus on Lisp, Lua, Erlang and Python.
-
-Other native [ZMTP](http://zmtp.org/) implementations are libzmq (C++), NetMQ (C#), JeroMQ (Java), libzmtp (C).
-
-You can easily talk to any other ZeroMQ socket or a more standard MPI stack on your network. 
-
-This integration enables millions of machines to communicate with [Torch](http://torch.ch), [PyTorch](http://pytorch.org/), [OpenResty](http://openresty.org/), [LÖVE](https://love2d.org), [Tornado](http://www.tornadoweb.org/en/stable/), [Turbo](https://turbo.readthedocs.io/en/latest/) or your favorite [Singularity](http://singularity.lbl.gov) instance and focus around mutualism and balance inside distributed systems of [C](https://en.wikipedia.org/wiki/C_(programming_language)), [Python](http://python.org), [Lua](https://lua.org) and [BEAM](http://erlang.org) processes.
-
-We make a stable workspace that anyone can use today, at [nonsense](https://nonsense.ws) these things work together into one unified environment with native support for [Luerl](https://luerl.org) and [LFE](http://lfe.io).

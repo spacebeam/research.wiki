@@ -1,3 +1,5 @@
+# Conflict
+
 Organizations that posses the capacity to deal adequately with conflict have been described as follows:
 
 1. They posses the machinery to deal constructively with conflict. They have an structure which facilitates constructive interaction between individuals and work groups.

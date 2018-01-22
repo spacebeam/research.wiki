@@ -28,7 +28,7 @@ We can find out these things by doing them directly by actually handling the tir
 By using the model, however, we can make some reasonable predictions about what will occur and therby accept or reject the choices open to us.
 
 
-## Overview
+### Overview
 In this process of abstraction and model building we deliberately select a few items, ignore may others, and then place the items chosen in a particular relationship to one another.
 
 In doing so we are intentionally ignoring facts or relationships that can influence the type of situation under study.

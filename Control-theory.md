@@ -33,9 +33,7 @@ There are also systems within systems and loops within the loops. Since control 
 
 Looking at control as a particular type of system make us appreciate how extraordinarily complex a topic it is, and at the same time gives us an extremely valuable approach to this subject.
 
-Title: Control Systems
-Date: 2016-08-02 16:20
-Category: Community
+## Control Systems
 
 Control is a word that has a number of meanings.
 
@@ -47,7 +45,7 @@ There are a number of different processes which produce control.
 
 Control is concerned not only with events directly related to the accomplishment of major purposes but also with maintaining the organization in a condition in which it can function adequately to achieve these major purposes.
 
-##The control process
+## The control process
 The study of control has received a great deal of attention by people in number of different fields. This has come about with the realization that control is basic to an extraordinarily wide array of things.
 
 All though the mechanism of control are different in each of these situations, analysis shows the process is the same.

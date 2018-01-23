@@ -43,7 +43,7 @@ WIKIDOC HTMLFOOT -->
 <!-- the following WIKIDOC comments are optional -->
 
 <!-- WIKIDOC COVER
-<div class='covertitle'>Nonsense Worlds<br><span class='generated'>Distributed Artificial Intelligence<br> ###_WIKIDOC_GENDATE_###</span></div>
+<div class='covertitle'>Nonsense Worlds<br><span class='generated'>Distributed Artificial Intelligence<br>https://nonsense.ws ###_WIKIDOC_GENDATE_###</span></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL

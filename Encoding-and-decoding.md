@@ -1,4 +1,4 @@
-# Encoding and Decoding
+# Encoding and decoding
 Introduction of the idea of code and the process of coding a message makes it apparent that the sender really includes several components.
 
 Since all communication is carried on in some form of language, all communications must have some process of encoding, that is, of translating information into the specific form in which it is going to be transmitted.

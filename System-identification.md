@@ -21,5 +21,5 @@ a term describing an element of control that passes a signal from a source in it
 
 A system which has only feed-forward behavior responds to its signal in a pee-defined way without responding to how the load reacts; its is in contract with a system that also has feedback.
 
-#### Feedback
+#### Feed-back
 Which adjusts the output to take account of how it affects the load, and how the load itself may vary unpredictably; the load is considered to belong to the external environment of the system.

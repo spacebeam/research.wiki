@@ -43,7 +43,7 @@ WIKIDOC HTMLFOOT -->
 <!-- the following WIKIDOC comments are optional -->
 
 <!-- WIKIDOC COVER
-<div class='covertitle'>Nonsense Lisp machine<br><span class='generated'>Distributed general-purpose AI entities<br><a href="https://nonsense.ws">nonsense.ws</a> ###_WIKIDOC_GENDATE_###</span></div>
+<div class='covertitle'>Nonsense Journal<br><span class='generated'>Distributed AI entities<br><a href="https://nonsense.ws">nonsense.ws</a> ###_WIKIDOC_GENDATE_###</span></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL

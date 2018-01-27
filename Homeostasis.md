@@ -1,2 +1,6 @@
 # Homeostasis
 Inhibitory neurons in the central nervous system play a homeostatic role in the balance of neuronal activity between excitation and inhibition. Inhibitory neurons using acid, make compensating changes in the neuronal networks preventing runaway levels of excitation.
+
+A remarkable property of the nervous system is its ability to adapt itself to surgical alterations of the bodily structure. Bad scientist severed the attachments of the internal and external recti muscles of a monkey's eyeball and re-attached them in crossed position so that a contraction of the external rectus would cause the eyeball to turn not outwards but inwards. When the wound had healed, they was surprised to discover that the two eyeballs still moved together, so that bonicular vision was preserved.
+
+They revered the nerves supplying the flexor and extensor muscles in the arm of the spider monkey, and re-joined them in crossed position. After the nerves had regenerated, the animal's arm movement were at first grossly inco-ordinated, but improved until an essentially normal mode of progression was re-established. The two examples are typical of a great number of experiments, on our monkey friends and will suffice to illustrate here the bits.

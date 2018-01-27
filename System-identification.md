@@ -20,6 +20,6 @@ The theoretical structure may vary from information on the smoothness of results
 Which adjusts the output to take account of how it affects the load, and how the load itself may vary unpredictably; the load is considered to belong to the external environment of the system.
 
 #### Feed-forward
-a term describing an element of control that passes a signal from a source in its external environment, often a command from a external operator, to a load elsewhere in its external environment.
+The element of control that passes a signal from a source in its external environment, often a command from a external operator, to a load elsewhere in its external environment.
 
 A system which has only feed-forward behavior responds to its signal in a pee-defined way without responding to how the load reacts; its is in contract with a system that also has feedback.

@@ -23,9 +23,3 @@ A system which has only feed-forward behavior responds to its signal in a pee-de
 
 #### Feedback
 Which adjusts the output to take account of how it affects the load, and how the load itself may vary unpredictably; the load is considered to belong to the external environment of the system.
-
-#### Cybernetics
-
-The study of communication and control of regulatory feedback both in living and lifeless systems, organisms, organizations, machines and in combination of those.
-
-Its focus is how anything digital, mechanical or biological controls its behavior, process information, reacts to information and changes or can be changes to better accomplish those three primary tasks.

@@ -1,5 +1,5 @@
 # Coordination
-Having covered the essential core of distribution let us now consider how several loops are connected to provide that synchronization of effort we think of as coordination.
+Having covered the essence of control let us now consider how several loops are connected to provide that synchronization of effort we think of as coordination.
 
 ## Programmed links
 If the process had given instruction to report immediately on completion of the task, this instruction facilitates linking the completed act with the next one. Through an information transfer, we call this a programmed link.

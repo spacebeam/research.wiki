@@ -26,3 +26,7 @@ Neurons do not loosely and unreliably remap the luminous intensities of the visu
 This amounts to a revolution in our outlook. It is now quite inappropriate to regard unit activity as a noisy indication of more basic and reliable processes involved in mental operations: instead, we must regard single neurons as the prime movers of these mechanisms. Thinking is brought about by neurons and we should not use phrases like "unit activity reflects, reveals, or monitors thought processes," because the activity of neurons, quire simply, are thought processes.
 
 This revolution stemmed from physiological work and makes us realize that the activity of each single neuron may play a significant role in perception (p.380)
+
+This aspect of his thinking led Barlow to formulate the first and most important of his five dogmas: A description of that activity of a single nerve cell which is transmitted to and influences other nerve cells and of a nerve cell's response to such infliences from other cells, is a complete enough description for functional understanding of the nervous system. There is nothing else "looking at" or controlling this activity, which must therefore provide a basis for understanding how the brain controls behaviour. Barlow, 1972.
+
+We shall return later on to more carefully examine the validity of this point of view, but for now lets us just enjoy it.

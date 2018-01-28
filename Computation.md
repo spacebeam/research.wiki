@@ -1,4 +1,4 @@
-# Computations
+# Computation
 What is computation?
 
 Computation reducible to:

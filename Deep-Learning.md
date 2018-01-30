@@ -1,4 +1,4 @@
-# Industrial Deep learning
+# Deep Learning
 This bits are about a solution to more intuitive computer problems. This solution allow computers to learn from experience and understand the worlds in terms of a hierarchy of concepts, with each concept defined through its relation to simpler concepts. By gathering knowledge from experience, this approach avoids the need for human operators to formally specify all the knowledge that the computer needs.
 
 The hierarchy of concepts enables the computer to learn complicated concepts by building them out of simpler ones. If we draw a graph showing how these concepts are built on top of each other, the graph is deep, with many layers. For this reason, we call this approach to AI deep learning.

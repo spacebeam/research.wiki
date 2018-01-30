@@ -1,4 +1,4 @@
-# What does it mean to see?
+# Vision
 This bits describe a general framework proposed by Marr for studying and understanding visual perception.
 
 In this framework, the process of vision proceeds by constructing a set of representation starting from a description of the input image, and culminating with a description of three-dimensional objects in the surrounding environment.
@@ -13,7 +13,9 @@ Our view is that both types of representations are required computationally, and
 
 In 1971, Roger N. Shepard and Jaqueline Metzler made line drawings of simple objects that differed from one another either by a three-dimensional rotation or by a rotation plus a reflection. They asked how long it took to decide whether two depicted ibjects differed by a rotation and a reflection or merely a rotation. They found that the time taken depended on the three-dimensional angle of rotation necesary to bring the two objects into correspondence. One is led thereby to the notion that a mental rotation of sorts is actually being performed, that a mental description of the first shape in a pair is being adjusted incrementally in orientation until it matches the second, such adjustment requiring greater time when greater angles are involved.
 
-But what of explanation? The development of amplifiers allowd Adrian (1928) and his colleagues to record the minute voltage changes that accompanuied the transmission of nerve signals. Their investigation showed that the character of the sensation so produced depended on wich fiber carried the message, not how the fiber was stimulated.
+## What does it mean to see?
+
+But what of explanation? The development of amplifiers allowed Adrian (1928) and his colleagues to record the minute voltage changes that accompanuied the transmission of nerve signals. Their investigation showed that the character of the sensation so produced depended on wich fiber carried the message, not how the fiber was stimulated.
 
 But perhaps the most exciting development was the new view that questions of psychological interest could be illuminated and perhaps even explained by neurophysiological experiments.
 

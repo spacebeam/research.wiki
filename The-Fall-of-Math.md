@@ -49,7 +49,7 @@ Physical indeterminacy in arbiters produces indeterminacy in Actors. The reason 
 
 According to Chris Fuchs [2004], quantum physics is a theory whose terms refer predominately to our interface with the world. It is a theory not about observables, not beables, but about 'dingables' we tap a bell with our gentle touch and listen for its beautiful ring.
 
-It is important to distinguish between indeterminacy in which factors outside the control of an information system are making decision and **choice** in which the information system has some control.
+It is important to distinguish between indeterminacy in which factors outside the control of an information system are making decision and *choice* in which the information system has some control.
 
 It is not sufficient to say that indeterminacy in Actor systems is due to unknown/unmodeled properties of the network infrastructure. The whole point of the appeal to quantum indeterminacy is to show that aspects of Actor systems can be unknowable and the participants can be entangled.
 

@@ -1,1 +1,0 @@
-# Demise and reincarnation of logic

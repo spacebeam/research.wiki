@@ -1,3 +1,5 @@
+# The labeling trouble
+
 The basic trouble with the labeling approach of scene analysis is that it is too limiting and stultifying a paradigm for vision, in much the same way that resolution is for deduction.
 
 The fundamental principle of resolution that **(not A)** and **(A or B)** together imply B, is occasionally useful.

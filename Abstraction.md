@@ -6,7 +6,7 @@ In approaching any situaton, the system trying to understand it, does not attemp
 
 This selection of some items and ignoring of others is a process of abstraction.
 
-It is the abstracting fomr a real or if you will empirical situation the tings seemingly most important to deal with.
+It is the abstracting form a real or if you will empirical situation the tings seemingly most important to deal with.
 
 # Model your challenge
 Taking the abstracted elements, the character with the flat tire begins to connect them into a pattern.

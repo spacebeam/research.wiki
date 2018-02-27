@@ -63,7 +63,7 @@ The view is thus like a canvas on which these features are painted to be studied
 
 The final ingredient of the view is the CUE. One form of CLUE is a particular combination of predicates, which can be bound to the view and which suggests the presence of a particular 3-D structure.
 
-## CLUES
+## Clues
 Such CLUES are like masks that act as triggers to specific central 3-D representations, and cause them to ask particular questions to try to verify that they represent is actually visible.
 
 3-D models are arranged into a number of mini-worlds: the first concern descriptions of primitive 3-D shapes, and later ones, the elaboration of these into representations of the objects with the system has to deal.
@@ -78,4 +78,19 @@ Our insistence of using 3D models for the basic representation of objects does n
 
 Indeed we regards knowledge about appearances as indispensable kinds of CLUE.
 
-## PLAN!
+## Plans
+It is helpful to introduce a tentative basic unit of organization of knowledge, called a PLAN! a 3-D model is a particular type of PLAN.
+
+A plan consists of code that serves the following three purposes:
+
+1. A trigger, that defines the circumstances in which the plan is run. The trigger defines the CLUES for the plan, and a given CLUE may depend on more than one circumstance. Furthermore, clues may be armed by particular circumstances, so that information that in one context fails to elicit a particular plan, in more suggestive circumstances will succeed.
+
+2. A body of code that runs when the plan is triggered. The body can apply further tests to see if the plan is really applicable and otherwise record its impressions of the situation in which it is being executed. It can contain other kinds of information, like what to do if the plan fails, and how to acquire more information about something the plan ran successfully on.
+
+PLANS are derived from a mixture of sources: from the "state vectors" of McCarthy (1964), from PLANNER-69, from an unpublished character recognition program that uses PLANS to represent the characters (Blomfied, Marr & Mollison 1972) and from ideas that come under the general heading of frame theory (Minsky 1973).
+
+Finally, at the risk of offending purists, we would like to mention that scattered over clinical and neurophysiological literature are hints that the mechanisms of masks, clues, and underlying 3-D representations that we organized into small theory of recognition, may have fairly closely corresponding analogs in primate and in Human visual systems.
+
+When we know in more detail the kinds of assertions that are useful for 3-D representations, it may be possible to formulate a succinct and concrete hypothesis about the kind of single unit response that one would expect from cells in the relevant occipito-parietal regions.
+
+Hypothesis of this kind are extremely difficult, but not quite impossible, to formulate: they are however comparatively easy to test.

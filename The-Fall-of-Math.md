@@ -1,7 +1,7 @@
 # The Fall of Math
 Logic programming is the proposal to implement systems using mathematical logic. 
 
-Perhaps the first published proposal to use mathematical logic for programming was John McCarthy's Advice Taker.
+Perhaps the first published proposal to use mathematical logic for programming was John McCarthy's Advice Taker paper.
 
 Planner was the first language to feature "procedural plans" that were called by "pattern-directed invocation" using "goals" and "assertions". A subset called Micro Planner was implemented by Gerry Sussman, Eugene Chariak and Terry Winograd and was used in Winograd's natural language understanding program SHRDLU, and some other projects.
 

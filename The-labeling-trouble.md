@@ -45,3 +45,37 @@ Yet we animals probably do have a great deal of special purpose computing power 
 
 Perhaps the most powerful idea that it becomes feasible to contemplate is that of running an analysis simultaneously at several different image resolutions.
 
+One of our objectives is to study how to make use of this kind of knowledge about a visual scene, with the ultimate intention of formulating a prescription for a piece of hardware capable of providing it. (Note this was 1973!)
+
+Our second principal interest arises because the world is basically 3-dimensional, and so if the system is to be able to handle a large amount of knowledge about the world, a decision has to be made rather early about whether to represent such knowledge in a 2-D knowledge solely about appearance or in a 3-D language.
+
+A major theme runing thorugh our approach, and one that we shall try to justify, is that the representation of visual objects should be translated into 3-D language as soon as possible.
+
+Thus we distinguish between that we call a VIEW of an object, and an underlying 3D model of that object.
+
+The VIEW is a perpheral mini-world in which low level visual routines can leave assertions about what they see outside.
+
+The VIEW knows about the possible different directions away from the viewer, which directions are near which other directions, and it has a crude knowledge about distance away from the viewer. (It seems familiar to the camera in a 3-D engine) 
+
+Closely associated with this world are other mini-worlds that can describe two-dimensional shape, movement, colour, and disparity between e.g the images on two cameras leaving their information bound to the names of directions in the view.
+
+The view is thus like a canvas on which these features are painted to be studied and interrogated by more central routines.
+
+The final ingredient of the view is the CUE. One form of CLUE is a particular combination of predicates, which can be bound to the view and which suggests the presence of a particular 3-D structure.
+
+## CLUES
+Such CLUES are like masks that act as triggers to specific central 3-D representations, and cause them to ask particular questions to try to verify that they represent is actually visible.
+
+3-D models are arranged into a number of mini-worlds: the first concern descriptions of primitive 3-D shapes, and later ones, the elaboration of these into representations of the objects with the system has to deal.
+
+Each 3-D model has its set of triggers, e.g the CUES from the VIEW mini-worlds, and a body of code that it will try to execute if it is triggers, ranging from low resolution visual CUES, through high resolution clues that detect a particular detail, to clues arrived at from a guess at the whole object. Notice that triggers are simply special ways of using an important kind of knowledge, akin to the role that features play in a systematic grammar for natural language (Halliday 1968).
+
+3D models are designed to suicide as early as possible, if they are inappropriate: and should be regarded as specific suggestions about how to see the information that caused their activation.
+
+Knowledge about the failure of a 3-D model can act as a trigger to other 3D models, yet another kind of information that the system must be able to use. It is a basic philosophy of the system that the 3-D representations of the world are what the system "remembers", and what it tries to maintain consistent with the information bound to the VIEW.
+
+Our insistence of using 3D models for the basic representation of objects does not preclude the use of catalogues of appearances of objects from different viewpoints.
+
+Indeed we regards knowledge about appearances as indispensable kinds of CLUE.
+
+## PLAN!

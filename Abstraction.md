@@ -9,11 +9,11 @@ This selection of some items and ignoring of others is a process of abstraction.
 It is the abstracting form a real or if you will empirical situation the tings seemingly most important to deal with.
 
 # Model your challenge
-Taking the abstracted elements, the character with the flat tire begins to connect them into a pattern.
+Taking the abstracted elements, a character with the flat tire begins to connect them into a pattern.
 
 Better yet, he weaves them into a model of the confronting situation, which we can use both to understand his plight and figure out what to do about it.
 
-The parts of this model would probably include, amoung other things, the flat tire, the image of the spare in the trunk, the telephone, the service station, his own forthcoming business meating, etc.
+The parts of this model would probably include, among other things, the flat tire, the image of the spare in the trunk, the telephone, the service station, a forthcoming business meting, etc.
 
 A second model would contain the telephone, the service station, and the repairman there.
 

@@ -13,7 +13,7 @@ There were some surprising results from this research including that mathematica
 
 Classical logic blows up in the face of inconsistent information that is becoming more ubiquitous with the growth of the internet.
 
-We have pass the midst of a huge paradigm shift and live now in a massive concurrent world full of new buzz words like IoT, cloud and edge computing, web and micro services and multi-core computer architectures living mostly in every computer and consumer device now.
+We have pass the midst of a huge paradigm shift and live now in a massive concurrent world full of new buzz words like IoT, cloud and edge computing, web and micro services and multi-core computer architectures living mostly in every computer and consumer device.
 
 This change enables a new generation of systems incorporating ideas from mathematical logic in their implementation, resulting on some reincarnation of logic programming. But something is often transformed when reincarnated!
 

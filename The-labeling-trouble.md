@@ -1,6 +1,6 @@
 The basic trouble with the labeling approach of scene analysis is that it is too limiting and stultifying a paradigm for vision, in much the same way that resolution is for deduction.
 
-The fundamental principle of resolution that (not A) and (A or B) together imply B, is occasionally useful.
+The fundamental principle of resolution that **(not A)** and **(A or B)** together imply B, is occasionally useful.
 
 But attempting to make a uniform resolution proof procedure, to mechanize deduction in a way that cannot be very sensitive to hints, hunches, and a wide variety of higher level knowledge about the particular domain in question is a cul-de-sac.
 

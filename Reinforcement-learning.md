@@ -1,0 +1,2 @@
+# Reinforcement learning
+One of the primary goals of the field of artificial intelligence (AI) is to produce fully autonomous agents that interact with their environment to learn optimal behaviors, improving over time through trial and error.

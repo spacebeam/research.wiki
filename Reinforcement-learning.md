@@ -13,4 +13,19 @@ Deep learning enables us to scale decision-making problems that were proviously 
 
 Unlike the handcrafted rules that have dominated chess-playing systems, AlphaGo was composed of neural networks that were trained using supervised and reinforcement learning, in combination with a traditional heuristic search algorithm.
 
-RL is a general way of approaching aptimisation problems by trial and error.
+RL is a general way of approaching optimisation problems by trial and error.
+
+## Reward-driven behavior
+The essence of RL is learning through interaction.
+
+An RL agent interacts with its environment and, upon observing the consequences of its actions, can learn to alter its own behavior in response to rewards received.
+
+This paradigm of trial-and-error learning has it roots in BEHAVIORAL PSYCHOLOGY, and is one of the main foundations of RL.
+
+The other key influence on RL is optimal control, which has lent the mathematical formalism, most notable dynamic programming that underpin the field.
+
+However, the challenge in that the agent needs to learn about the consequences of actions in the environment by trial and error, unlike in optimal control, a model of the state transition dynamics is not available to the agent.
+
+Every interaction with the environment yields information, which the agent uses to update its knowledge, In a control and signal processing context, the observation would be described by a measurement / observation mapping in a state-space-model that depends on the current state mapping the previously applied action.
+
+## Model-based RL

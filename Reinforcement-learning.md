@@ -33,4 +33,8 @@ Every interaction with the environment yields information, which the agent uses 
 ## Model-based RL
 The key idea behind model-based RL is to learn a transition model that allows for simulation of the environment without interacting with the environment directly.
 
-Model-based RL does not assume specific prior knowledge.
+Model-based RL does not assume specific prior knowledge. However, in practice, we can incorporate prior knowledge (e.g., physics based models to speed up learning.) Model learning plays an important role in reducing the amount of required interactions with the (real) environment, which may be limited in practice.
+
+An orthogonal approach to speeding up learning is to exploit parallel computation, in particular, methods for training networks through asynchronous gradient updates have been developed for use on both single machines and distributed systems.
+
+By keeping a canonical set of parameters that are read by and updated in an asynchronous fashion by multiple copies of a single network, computation can be efficiently distributed over both processing cores in a CPU, and across CPUs in a cluster of machines.

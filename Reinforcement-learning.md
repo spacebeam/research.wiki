@@ -7,9 +7,7 @@ A principled mathematical framework for experience-driven autonomous learning is
 
 Through crafting introduce biases into neural network architectures, particularly that of hierarchical representations, machine learning practicioners have made effective progress in adressing the curse of dimensionality.
 
-The aim of this paper is join the StarCraft: Broodwar AI tournament conveying innovative ways in which neural networks can be used to bring us closer towards more general purpose systems.
-
-Deep learning enables us to scale decision-making problems that were proviously intractable, i.e: settings with high-dimensional state and action spaces.
+Differentiable programming enables us to scale decision-making problems that were previously intractable, i.e: settings with high-dimensional state and action spaces.
 
 Unlike the handcrafted rules that have dominated chess-playing systems, AlphaGo was composed of neural networks that were trained using supervised and reinforcement learning, in combination with a traditional heuristic search algorithm.
 

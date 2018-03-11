@@ -82,10 +82,10 @@ The problem is after all the problem of attention, and seen best in the activity
 
 For our purposes, the physiological evidence can be treated under two heads, bearing on: 
 
-1. I; the existence and properties of continuous cerebral activity, 
-2. II; the nature of synaptic transmission in the central nervous system.
+1. First argument; the existence and properties of continuous cerebral activity, 
+2. Second argument; the nature of synaptic transmission in the central nervous system.
 
-### I
+### First argument
 Confirmation by Adrian, have shown with practical certainty that central nervous system is continuously active, in all parts, whether exposed to afferent stimulation or not. 
 
 There are changes of cell potential without active transmission of impulses, there is a considerable body of evidence to show that neural tissue is persistently active; Elsewhere Adrian (1934, p. 1126) has stated his general conclusions: "There are cell mechanisms in the brain which are set so that a periodic discharge is bound to take place. The moment at which it occurs can be greatly altered by afferent influences, but it cannot be postponed indefinitely."; spontaneity of firing by central neural cells is not philosophic indeterminacy, the "spontaneity" means only that synaptic stimulation is not the sole cause of firing. 
@@ -94,7 +94,7 @@ Adrian also pointed out, that a cell that is capable of firing spontaneously is 
 
 It does seem clear from the facts discussed, from the large potentials observed in sleep, and from the hypnotic effect of minimizing the normal variation of sensory activity, that the sensory input to the brain has a constantly necessary function for adaptive behavior.
 
-### II
+### Second argument
 The nature of synaptic transmission in the central nervous system is also of fundamental importance for the theory of behavior. Transmission is not simply linear but apparently always involves some closed or recurrent circuits; and a single impulse cannot ordinarily cross a synapse-two or more must act simultaneously, and two or more afferent fibers must therefore be active in order to excite a third to which they lead.
 
 In a single system, and with a constant set of connections between neurons in the system, the direction in which an entering excitation will be conducted may be completely dependent on the timing of other excitation. Connections are necessary but may not be decisive in themselves; in a complex system, especially, time factors must always influence the direction of conduction; the idea of connections can again be useful in psychology theory, and the question of "synaptic resistances" is completely reopened modern neuroanatomy and electrophysiology have changed the question completely, and the significance of synaptic connections must be examined all over again.

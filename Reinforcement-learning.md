@@ -79,7 +79,6 @@ These experiments involve the game of StarCraft: Brood War, which requires appro
 
 We use models of the simplest possible form, state-aggregation or "grid" models to represent the value function.
 
-### Introduction?
 The most impressive successes of reinforcement learning so far have all used extensive offline experience with a model or simulation of the task in order to attain a high level of performance (Tesauro 1992), (Crites & Barlo 1996), (Zhang & Dietterch 1995), (DeepMind, 2016) In these cases the model could be assumed completely known a priori, but models can also be useful even if they must be learned.
 
 It is possible that model-based reinforcement learning will generalize naturally and easily to the use of learned, approximate environmental models, but this is by o means certain.

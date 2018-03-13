@@ -37,7 +37,7 @@ However, the challenge in that the agent needs to learn about the consequences o
 
 Every interaction with the environment yields information, which the agent uses to update its knowledge, In a control and signal processing context, the observation would be described by a measurement / observation mapping in a state-space-model that depends on the current state mapping the previously applied action.
 
-## Integrated Architecture for Learning, Planning and Reacting.
+## Learning, Planning and Reacting.
 Dyna is an AI architecture that integrates learning, planning, and reactive execution.
 
 Learning methods are used in Dyna both for compiling planning results and for updating a model of the effects of the agents actions on the world.

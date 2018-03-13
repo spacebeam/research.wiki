@@ -71,3 +71,41 @@ Reinforcement learning is the name we use for this more primitive, direct kind o
 In essence an "experience" is a single unit of experience consisting of a starting state, an action, a resulting state, and a resulting reward. The theory of Dyna is based on the theory of dynamic programming (e.g, Bertsekas, 1987) and on the relationship of dynamic programming to reinforcement learning (Walkins, 1989; Barto, Sutton & Watkins, 1990), to temporal-difference learning (Sutton 1988) and to AI methods for planning and search (Korf, 1990)
 
 ### Model-based Reinforcement Learning
+Model-based RL, in which a model of the environment's dynamics is learned and used to supplement direct learning from experience, has been proposed as a general approach to learning and planning.
+
+We present the first experiments with this idea in which the model of the environment's dynamics is both approximate and learned online.
+
+These experiments involve the game of StarCraft: Brood War, which requires approximation of both value function and model because it has continuous state variables.
+
+We use models of the simplest possible form, state-aggregation or "grid" models to represent the value function.
+
+### Introduction?
+The most impressive successes of reinforcement learning so far have all used extensive offline experience with a model or simulation of the task in order to attain a high level of performance (Tesauro 1992), (Crites & Barlo 1996), (Zhang & Dietterch 1995), (DeepMind, 2016) In these cases the model could be assumed completely known a priori, but models can also be useful even if they must be learned.
+
+It is possible that model-based reinforcement learning will generalize naturally and easily to the use of learned, approximate environmental models, but this is by o means certain.
+
+Model-free methods have the advantage that they are not affected by modeling errors.
+
+They always learn directly from real experience, which however noisy or rare, is always a true sample of the real system.
+
+Whenever learning is done from an approximate model these arises the danger that modeling errors will permanently harm performance.
+
+In this and other respects the case of model-based learning in which the model is inherently approximate is a critical test for the idea of model-based learning.
+
+In this work we present the first of two experimental tests of model-based reinforcement learning with differentiable learning models.
+
+### Learning a Model
+We propose to learn the model of the environment while obtaining on-line experience and then use this model to facilitate learning.
+
+Given a state and action, the model of the environment predicts the next state.
+
+The mapping can be learned from observing actual state transitions. In the case of discrete state space the transitions can be stored in the lookup table.
+
+However we also experimented with the continuous state space task, hence the mapping approach using state aggregation was implemented.
+
+That is, a fine grid was laid over the 2-dimensional state space, and each real state represented by the grid box within which it fell.
+
+### Using a Model
+The simple way of using the model is implemented in Dyna algorithm (Sutton 1990). The model updates are selected randomly among the updates already experienced in reality.
+
+All updates are gathered in the queue and the ones that have the biggest difference or the ones that are nearest to the starting state are updated first.

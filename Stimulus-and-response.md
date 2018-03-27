@@ -1,5 +1,5 @@
 # Stimulus and response
-The first objective is to present Donald O. Hebb theory of behavior in some form of ugly cutted digital resume for the consideration of LFE hackers; it seek a common ground with the physics, neurologist, and cognitive scientists, to show them how this bits relates to their problems and at the same time to make it more possible for them to contribute to this guide the first common sense thing to do after consume this bits is get the real thing on paper, so prepare yourself to be amazed by 1949 neural networks.
+The first objective is to present Donald O. Hebb theory of behavior in some form of ugly cutted digital resume for the consideration of Lisp hackers; it seek a common ground with the physics, neurologist, and cognitive scientists, to show them how this bits relates to their problems and at the same time to make it more possible for them to contribute to this guide the first common sense thing to do after consume this bits is get the real thing on paper, so prepare yourself to be amazed by 1949 neural networks.
 
 Ego, Id, and Superego are concepts that help one to see and state important facts of behavior, but they are also dangerously easy to treat as ghostly realities: as agents that want this or disapprove of that, overcoming one another by force or guile, and punishing or being punished.
 

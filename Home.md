@@ -130,7 +130,7 @@ I will only mention the great works of Robert Virding I owe in large measure the
 
 If this bits has a value it consists in two things. First that in thoughts are expressed, and this value will be the greater the better the thoughts are expressed. Here I am conscious that I have fallen short of the possible. Simple because my powers are insufficient to cope with the task, may others come and do it better.
 
-On the other hand the truth of the thoughts communicated here seems to me inconsistency robust. And if I am not mistaken in this, then the value of this work secondly consists in the fact that it shows how little has been done to solve this problems.
+On the other hand the truth of the thoughts communicated here seems to me inconsistent and robust. And if I am not mistaken in this, then the value of this work secondly consists in the fact that it shows how little has been done to solve this problems.
 
 One of the factors that make the life of self-regulating systems difficult at times is that they have blind spots where elements working with them are incapable of adequately understanding what is going on.
 

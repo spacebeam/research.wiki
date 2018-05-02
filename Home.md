@@ -118,7 +118,7 @@ WIKIDOC TOCXSL -->
 <!-- WIKIDOC PDFONLY
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
-*Don't for fuck's sake, be afraid of talking nonsense! But you must pay attention to your nonsense.*
+*Don't for heaven's sake, be afraid of talking nonsense! But you must pay attention to your nonsense.*
 - Ludwig Wittgenstein
 
 ## Undecidable decisions

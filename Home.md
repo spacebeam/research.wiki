@@ -43,7 +43,7 @@ WIKIDOC HTMLFOOT -->
 <!-- the following WIKIDOC comments are optional -->
 
 <!-- WIKIDOC COVER
-<div class='covertitle'>The Fall of Lambda<br><span class='generated'>Distributed AI entities ###_WIKIDOC_GENDATE_###</span></div>
+<div class='covertitle'>Sector F Lambda Complex<br><span class='generated'>The fall of lambda calculus ###_WIKIDOC_GENDATE_###</span></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL

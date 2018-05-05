@@ -114,13 +114,13 @@ WIKIDOC COVER -->
 WIKIDOC TOCXSL -->
 
 <!-- end of wikidoc config section -->
+<!-- WIKIDOC PDFONLY
+<h1>Preface</h1>
+WIKIDOC PDFONLY -->
 
 *Don't for heaven's sake, be afraid of talking nonsense! But you must pay attention to your nonsense.*
 - Ludwig Wittgenstein
 
-<!-- WIKIDOC PDFONLY
-<h1>Preface</h1>
-WIKIDOC PDFONLY -->
 This  bits will perhaps only be understood by those who have themselves already thought the thoughts which are expressed in it, or similar thoughts. It is therefore not a text-book. Its object would be attained if it afforded pleasure to one who read it with understanding.
 
 How far my efforts agree with those of other hackers I will not decide. Indeed what I have here written makes no claim to novelty in points of detail; and therefore I give no sources, because it is indifferent to me whether what I have thought has already been thought before me by another.

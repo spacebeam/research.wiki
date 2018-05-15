@@ -125,7 +125,7 @@ This  bits will perhaps only be understood by those who have themselves already 
 
 How far my efforts agree with those of other hackers I will not decide. Indeed what I have here makes no claim to novelty in points or details; and therefore I give no sources, because it is indifferent to me whether what I have thought has already been thought before me by another.
 
-I will only mention the great works of Robert Virding I owe in large measure the stimulation of my thoughts.
+I will only mention the work of Robert Virding I owe in large measure the stimulation of my thoughts.
 
 On the other hand the truth of the thoughts communicated here seems to me inconsistent and robust. And if I am not mistaken in this, then the value of this work secondly consists in the fact that it shows how little has been done to solve this problems.
 

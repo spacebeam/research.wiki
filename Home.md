@@ -131,9 +131,7 @@ On the other hand the truth of the thoughts communicated here seems to me incons
 
 One of the factors that make the life of self-regulating systems difficult at times is that they have blind spots where elements working with them are incapable of adequately understanding what is going on.
 
-No natural language is entirely complete or self-sufficient.
-
-The same is true of systems and, in fact, has been since "language" is vital to the transmission of information in a system; but the inconsistency, problem, bugs can enter systems in multiple ways.
+No natural language is entirely complete or self-sufficient. The same is true of systems and, in fact, has been since "language" is vital to the transmission of information in a system; but the inconsistency, problem, bugs can enter systems in multiple ways.
 
 To cope with these "blind spots" we have to make use of another vocabulary or system outside the one in which the doubt exists.
 

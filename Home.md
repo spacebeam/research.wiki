@@ -121,9 +121,9 @@ WIKIDOC PDFONLY -->
 *Don't for heaven's sake, be afraid of talking nonsense! But you must pay attention to your nonsense.*
 - Ludwig Wittgenstein
 
-This  bits will perhaps only be understood by those who have themselves already thought the thoughts which are expressed in it, or similar thoughts. It is therefore not a text-book. Its object would be attained if it afforded pleasure to one who read it with understanding.
+This  bits will perhaps only be understood by those who have themselves already thought the thoughts which are expressed in it, or similar thoughts. It is therefore not a text-book. Its objective would be attained if it afforded pleasure to one who read it with understanding.
 
-How far my efforts agree with those of other hackers I will not decide. Indeed what I have here written makes no claim to novelty in points of detail; and therefore I give no sources, because it is indifferent to me whether what I have thought has already been thought before me by another.
+How far my efforts agree with those of other hackers I will not decide. Indeed what I have here makes no claim to novelty in points or details; and therefore I give no sources, because it is indifferent to me whether what I have thought has already been thought before me by another.
 
 I will only mention the great works of Robert Virding I owe in large measure the stimulation of my thoughts.
 
@@ -131,7 +131,7 @@ On the other hand the truth of the thoughts communicated here seems to me incons
 
 One of the factors that make the life of self-regulating systems difficult at times is that they have blind spots where elements working with them are incapable of understanding what is going on.
 
-No natural language is entirely complete or self-sufficient. The same is true of systems and, in fact, has been since "language" is vital to the transmission of information in a system; but the inconsistency, problem, bug can join the party in multiple ways.
+No natural language is entirely complete or self-sufficient. The same is true of systems and, in fact, has been since "language" is vital to the transmission of information in a system; but the inconsistency, problem, bug, will join the party in multiple ways.
 
 To cope with these "blind spots" we have to make use of another vocabulary or system outside the one in which the doubt exists.
 

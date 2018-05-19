@@ -137,4 +137,4 @@ By going to another means of communication, such as finding a picture. The strat
 
 The incompleteness of the system or language is compensated for by resorting to something outside of the system, by using another language or another system.
 
-If this bits has a value it consists in two things. First that in thoughts are expressed, and this value will be the greater the better the thoughts are expressed. Here I am conscious that I have fallen short of the possible. Simple because my powers are insufficient to cope with the task, may others come and do it better.
+If this bits has a value it consists in that thoughts are expressed in it, and this value will be the greater the better the thoughts are expressed. Here I am conscious that I have fallen short of the possible. Simple because my powers are insufficient to cope with the task, may others come and do it better.

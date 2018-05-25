@@ -131,10 +131,8 @@ One of the factors that make the life of self-regulating systems difficult at ti
 
 No natural language is entirely complete or self-sufficient. The same is true of systems and, in fact, has been since "language" is vital to the transmission of information in a system; but the inconsistency, problem, bug, will join and crash the party in multiple ways.
 
-To cope with these "blind spots" we have to make use of another vocabulary or system outside the one in which the doubt exists.
+To cope with these "blind spots" we have to make use of another vocabulary or system outside the one in which the doubt exists. By going to another means of communication, such as finding a picture. 
 
-By going to another means of communication, such as finding a picture. The strategy in these solutions is the same. 
+The strategy in these solutions is the same. The incompleteness of the system or language is compensated for by resorting to something outside of the system, by using another language or another system.
 
-The incompleteness of the system or language is compensated for by resorting to something outside of the system, by using another language or another system.
-
-If this bits has a value it consists in that thoughts are expressed in it, and this value will be the greater the better the thoughts are expressed. Here I am conscious that I have fallen short of the possible. My powers are insufficient to cope with the task, may others come and do it better.
+If this bits have value it consists in that thoughts are expressed in it, and this value will be the greater the better the thoughts are expressed. Here I am conscious that I have fallen short of the possible. My powers are insufficient to cope with the task, may others come and do it better.

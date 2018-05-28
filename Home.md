@@ -1,5 +1,5 @@
 <!-- WIKIDOC CONFIG
---filename documentation.pdf
+--filename fall-lambda.pdf
 --page-size A4
 --margin-top 2cm
 --margin-left 2cm
@@ -118,8 +118,7 @@ WIKIDOC TOCXSL -->
 <h1>Preface</h1>
 WIKIDOC PDFONLY -->
 
-*Don't be afraid of talking nonsense! But you must pay attention to your nonsense.*
-- Ludwig Wittgenstein
+"Don't be afraid of talking nonsense! But you must pay attention to your nonsense." &mdash; Ludwig Wittgenstein
 
 This  bits will perhaps only be understood by those who have themselves already thought the thoughts which are expressed in it, or similar thoughts. It is therefore not a text-book. Its objective would be attained if it afforded pleasure to one who read it with understanding.
 

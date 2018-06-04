@@ -124,16 +124,6 @@ This  bits will perhaps only be understood by those who have themselves already 
 
 How far my efforts agree with those of other hackers I will not decide. Indeed what I have here makes no claim to novelty in points or details; and therefore I give no sources, because it is indifferent to me whether what I have thought has already been thought before me by another.
 
-I will only mention the great works of Robert Virding I owe in large measure the stimulation of my thoughts. On the other hand the truth of the thoughts communicated here seems to me inconsistent and robust in the face of continually pervasive inconsistencies. And if I am not mistaken in this, then the value of this work consists in the fact that it shows how little has been done to solve this problems.
-
-One of the factors that make the life of self-regulating systems difficult at times is that they have blind spots where elements working with them are incapable of understanding what is going on.
-
-No natural language is entirely complete or self-sufficient. The same is true of systems and, in fact, has been since "language" is vital to the transmission of information in a system; but the inconsistency, problem, bug, will join and crash the party in multiple ways.
-
-To cope with these "blind spots" we have to make use of another vocabulary or system outside the one in which the doubt exists. By going to another means of communication, such as finding a picture. 
-
-The strategy in these solutions is the same. The incompleteness of the system or language is compensated for by resorting to something outside of the system, by using another language or another system.
-
 If this bits have value it consists in that thoughts are expressed in it, and this value will be the greater the better the thoughts are expressed. 
 
 I have not embellished with swelling or magnificent words, nor stuffed with rounded periods, nor with any extrinsic allurements or adornments whatever, with which so many are accustomed to embellish their works; for I have wished either that no honor should be given it, or else that the truth of the matter and the weightiness of the theme shall make it acceptable. 

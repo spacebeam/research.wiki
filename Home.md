@@ -164,7 +164,7 @@ The two ideas or concepts to be associated might have not only phases, but one o
 
 Two concepts may acquire a latent "association" without even having occurred together in the subject's past experience.
 
-## Essay on mind
+## Cognitive processes
 
 Mind is the central psychological problem, although it is no longer fashionable to say so, psychologists prefer to talk about "cognitive processes" instead.
 

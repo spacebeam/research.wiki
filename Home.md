@@ -184,13 +184,6 @@ Monism, the idea that mind and matter are not fundamentally different but differ
 
 Mind is the capacity for thought, consciousness, a variable state, is a present activity of thought processes in some form; and though itself is an activity of the brain.
 
-### What about the computer?
-Doies it think, and if so does that make it conscious?
-
-The mammalian brain is enormously more complex than any present AI. not only in the number of functional elements but also in its connections, the individual neuron frequently having synaptic connection with upwards of a thousand others.
-
-The argument then is that a computer built on the plan of the mammalian brain, and of a complexity at least equal to that of the brain of the laboratory rat, might be conscious.
-
 ### Nonsense about behaviorism
 Another impediment to understanding in this field common failure to see how the behavioristic emphasis in psychology came about, together with failure to understand the meaning of that term, behaviorism, known in some circles as "cognitive computing" has become a term of abuse.
 

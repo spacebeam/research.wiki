@@ -119,6 +119,16 @@ WIKIDOC TOCXSL -->
 WIKIDOC PDFONLY -->
 "Man is evidently the most intelligent animal but also, it seems, the most emotional." &mdash; D.O Hebb
 
+We have produced this primarily to guide our own explorations in computational nonsense.
+
+The guide can be optained elsewhere and used in a self-guided exploration. The material covered comes from a hidden list of books an papers. This represent fairly small coverage, since many prominent workers in the field contribute to these works and many of the models built upon the pioneering work of others.
+
+There are some gaps, but we have found that once mammals have gained some hands-on experience with a subject of models in the field, there is considerable possible transfer, and they are able to assimilate written material about other models better once they have had this experience.
+
+We hope that the coverage of basic theoretical and historical material provided in the guide will help to free you to devote some time and discussions to the ideas and motiviation behind the models and to introduce material we have not covered here.
+
+In some cases, it may even be possible that monkeys with programming experience to extend the software and explore variants of the models that we have not implemented or even to develop new models of their own.
+
 D.O Hebb propose that the human capacity for recognizing patterns without eye movement is possible only as the result of an intensive and prolonged visual training that goes on from the movement of birth, during every moment that the eye are open, with an increase in skill evident over a period of 12 to 16 years at least.
 
 During the continuous, intensive, and prolonged visual training of infancy and childhood, we learn to recognize the direction of line and the distance between points, separately for each grossly separate part of the visual field.

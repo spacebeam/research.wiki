@@ -123,7 +123,7 @@ We have produced this primarily to guide our own explorations in computational n
 
 The guide can be obtained elsewhere and used in a self-guided exploration. The material covered comes from a hidden list of books and papers. This represent fairly small coverage, since many prominent workers in the field contribute to these works and many of the models built upon the pioneering work of others.
 
-There are some gaps, but we have found that once mammals have gained some hands-on experience with a subject of models in the field, there is considerable possible transfer, and they are able to assimilate written material about other models better once they have had this experience.
+There are some gaps, but we have found that once mammals have gained some hands-on experience with a subject of models in the field, there is considerable possible transfer, and they are able to assimilate material about other models better once they have had this experience.
 
 We hope that the coverage of basic theoretical and historical material provided in the guide will help to free you to devote some time and discussions to the ideas and motiviation behind the models and to introduce material we have not covered here.
 

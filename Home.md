@@ -194,53 +194,6 @@ Monism, the idea that mind and matter are not fundamentally different but differ
 
 Mind is the capacity for thought, consciousness, a variable state, is a present activity of thought processes in some form; and though itself is an activity of the brain.
 
-### Nonsense about behaviorism
-Another impediment to understanding in this field common failure to see how the behavioristic emphasis in psychology came about, together with failure to understand the meaning of that term, behaviorism, known in some circles as "cognitive computing" has become a term of abuse.
-
-In 1913, Watson did two things, that must be distinguished if we are to understand his position.
-
-He proposed a general method for psychology, and he began the development of a theory to agree with it.
-
-The theory was soon found to be defective, but it was not stupid and it had the immediate value of stimulating the research that led to its refutation and at the same time added to our understanding of human beings.
-
-A factual theoretical development which have changed the study of mind and behavior as radically as genetics changed the study of heredity; have all been the product of objective analysis, that is to say: behavioristic analysis.
-
-Thorndike, and later Skinner, on learning and reinforcement, Binet, and later Piaget on the development of though in childhood, kOhler on insight, Lashley o perception, Tolman on spatial orientation (the cognitive map), Beach on instinct as an aspect of intelligence (or vice versa), Lewin on cognitive motivation, Broadbent on the channeling of perception, and all from D.O Hebb's laboratory, showing the dependence of mind and thought on a close relation with the environment.
-
-Unfortunately for Watson, the facts were wrong, at best incomplete, but it was not only in 1938, 25 years later, that this was finally established by Lorente de N0, and only in 1940 that the changed situation was brought to the attention of the psychological world by Hilgard and Marquis (1940), in a brief reference to the possibility of the brain's holding input before transmitting it to the muscles.
-
-Meanwhile, psychologists had been attacking Watson's theory by experimental means, beginning with Hunter's (1913) demonstration of delayed response in Harvey Carr's laboratory at Chicago, which showed that raccoons and children possessed a kind of cognitive function that Watson's theory denied them.
-
-"Behaviorism" is not synonymous with any particular theory of behavior; Lashley and Toldman both called themselves behaviorists, though each of them spend the better part of his career showing the inadequacy of the particular theory of behavior that Watson had proposed.
-
-Programmed learning is not a substitute for teaching, but a valuable tool for the teacher's use where learning is concerned.
-
-To talk of behaviorism as bind incompetence is ignorance or prejudice or both. It is certainly not a mark of fellowship.
-
-There are things going on in ones mind that are not introspectable at all.
-
-The role of introspection in psychological research was challenged in George Humphrey's book Thinking (1951) showed that classical instrospectors though were describing a sensation were really describing the external event or object that had given rise to the sensation.
-
-He generalize his convincing and has not been refuted:
-
-"We perceive objects directly, not through the intermediary of 'presentations', 'ideas', or 'sensations'.
-
-Similarly, we imagine objects directly, not through the intermediary of images, though images are present as an important part of the whole activity" (p. 129)
-
-What one is aware of in perception is not a percept but the object that is perceived; what is given in imagination is an illusory external object, not an internal mental representation called an image.
-
-The great 20th century change was made by Adrian on spontaneous firing, in 1934, and Lorente de N0 on holding, in 1938.
-
-In 1920 the cerebral cortex was solely a variable transmitter: in the common analogy, a mere switchboard.
-
-Watson had full scientific warrant for denying any purely internal activity such as ideas or imagery, set or delayed response (in which excitation is held for short periods) or perception in the form of an elaboration of sensory input.
-
-Today it is apparent that the nervous system is fully capable of handling ideation and creative thought. But there is hard core of learning theorist who, denying any interest in neural function, still conspicuosly limit their research and discussion to those features that Watson's neurophysiology could comprehend.
-
-Other psychologist, many of the, are set in a different theoretical posture, but still one that was determined by the long battle against Watsonian theory.
-
-They too deny any interest in neurology and still be deeply influenced by an earlier set of neurological ideas.
-
 ### Parallelism
 The theory that mental events and brain events run side by side, perfectly, correlated but not causally related: in the old analogy, like two clocks that stay perfectly in step but not because either influences the other.
 

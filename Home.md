@@ -1,6 +1,6 @@
 # How many kinds of sentences are there?
 
-Say assertion, question and command?, there are countless kinds; countless different kinds of use of all the things we call "signs", "words", "sentences". And this diversity is not something fixed, given once for all; but new types of language, new language-games, as we may say, come into existence, and others become obsolete and get forgotten. We can get a rough picture of this changes in mathematics.
+Say assertion, question and command?, there are countless kinds; countless different kinds of use of all the things we call "signs", "words", "sentences". And this diversity is not something fixed, given once for all; but new types of language, new language-games, as we may say, come into existence, and others become obsolete and get forgotten. We can get a picture of this in mathematics.
 
 The word "language-game" is used here to emphasize the fact that the speaking of language is part of an activity, or of a form of life.
 
